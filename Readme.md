@@ -1,6 +1,3 @@
-## for backend/server line number 5 to 80
-
-## for fronted/client line number 84 to 78 last
 
 # 🎨 Task Manager – Backend
 
