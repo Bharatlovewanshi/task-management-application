@@ -1,0 +1,13 @@
+# Node / JavaScript
+node_modules/
+**/node_modules/
+
+
+# Environment variables
+.env
+.env.*
+**/.env
+**/.env.*
+
+# OS / Editor files
+.vscode/
